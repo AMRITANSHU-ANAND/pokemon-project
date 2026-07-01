@@ -53,6 +53,21 @@ nav button{
   height: 10%;
   width: 100%;
 }
+#filter{
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid grey;
+  background-color: white;
+  box-shadow:gray;
+  display: flex;
+  align-items: center;
+}
+.search-btn{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
 .search-box{
     width: 320px;
     height: 56px;
@@ -91,7 +106,7 @@ nav button{
 }
 .card{
     width:100%;
-    height:70%;
+    height:60%;
     display:flex;
     justify-content:center;
     align-items:center;
@@ -175,6 +190,14 @@ section button{
 
     box-shadow:0 8px 20px rgba(0,0,0,.06);
 }
+.one button{
+  padding: 10px;
+  border-radius: 50%;
+  border: 1px solid grey;
+  background-color: white;
+  box-shadow:gray;
+
+}
 footer{
   height: 20%;
   display: flex;
@@ -182,4 +205,22 @@ footer{
   align-items: center;
   justify-content: center;
   color:gray;
+}
+footer h2{
+  font-size: 20px;
+  color:gray;
+}
+footer img{
+  height: 20px;
+  color:gray;
+}
+
+
+.pokemon-card button{
+  padding: 10px;
+  border-radius: 50%;
+  border: 1px solid grey;
+  background-color: white;
+  box-shadow:gray;
+
 }
